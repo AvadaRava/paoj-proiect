@@ -1,0 +1,11 @@
+# Ignoram folderele compilate de Java/Maven
+target/
+*.class
+
+# Ignoram fisierele specifice editorului VS Code
+.vscode/
+
+# Ignoram baza de date si fisierele generate local
+*.db
+*.sqlite
+audit.csv
